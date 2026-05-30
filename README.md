@@ -335,11 +335,11 @@ Saída:
 
 ## 👥 Autores
 
-[Seu Nome / Grupo]
+Mateus Chrysóstomo de Siqueira/Erik Branco/ Paulo Vitor / Arthur Freitas
 
 **Disciplina:** Arquitetura de Computadores  
-**Professor:** [Nome do Professor]  
-**Data:** [Data]
+**Professor:* Diego Leonel Cadette Dutra.  
+**Data:** 20/03/2026
 
 ---
 
